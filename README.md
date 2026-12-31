@@ -1,117 +1,77 @@
 <div align="center">
 
-<img src="docs/banniere.png" alt="Amorce : Android 17 sur votre PC, depuis une clé USB" width="900">
+# Amorce
 
-### Une clé USB, et votre PC passe sous Android 17.
+### Que doit démarrer cette clé ?
 
-*Branchez une clé, faites votre choix, cliquez sur « Créer la clé » :<br>Amorce télécharge Android, le vérifie et prépare une clé qui démarre sur votre PC, à côté de Windows ou à sa place.*
-
-<br>
-
-[![Télécharger](https://img.shields.io/badge/⬇_Télécharger-version_1.0.0-57E69A?style=for-the-badge&labelColor=0A1120)](https://github.com/lerapeurdu62280-debug/Amorce-Download/releases/latest)
-[![Prix](https://img.shields.io/badge/prix-gratuit-57E69A?style=for-the-badge&labelColor=0A1120)](#%EF%B8%8F-télécharger)
-[![Windows](https://img.shields.io/badge/Windows-10%20%2F%2011-57E69A?style=for-the-badge&labelColor=0A1120)](#%EF%B8%8F-télécharger)
-[![Français](https://img.shields.io/badge/interface-français-57E69A?style=for-the-badge&labelColor=0A1120)](#)
-[![Discord](https://img.shields.io/badge/Discord-rejoindre_l%E2%80%99atelier-57E69A?style=for-the-badge&logo=discord&logoColor=white&labelColor=0A1120)](https://discord.gg/W5hd36CW6b)
+*Windows sur mesure, Android TV, Android 17 ou une console rétro :<br>une seule fenêtre prépare la clé USB, l'écrit et la relit en entier.*
 
 <br>
 
-<img src="docs/screenshots/01-composer.png" alt="Écran principal d'Amorce : la clé USB et les choix d'installation" width="900">
+[![Télécharger](https://img.shields.io/badge/⬇_Télécharger-version_2.1.0-62B6F7?style=for-the-badge&labelColor=0A1120)](https://github.com/lerapeurdu62280-debug/Amorce-Download/releases/latest)
+[![Prix](https://img.shields.io/badge/prix-gratuit-62B6F7?style=for-the-badge&labelColor=0A1120)](#%EF%B8%8F-télécharger)
+[![Windows](https://img.shields.io/badge/Windows-10%20%2F%2011-62B6F7?style=for-the-badge&labelColor=0A1120)](#%EF%B8%8F-télécharger)
+[![Discord](https://img.shields.io/badge/Discord-rejoindre_l%E2%80%99atelier-62B6F7?style=for-the-badge&logo=discord&logoColor=white&labelColor=0A1120)](https://discord.gg/W5hd36CW6b)
 
-<sub><i>Composez votre clé : ce qu'elle contiendra se voit d'un coup d'œil.</i></sub>
+<br>
 
-<br><br>
-
-[**Pourquoi**](#-pourquoi-amorce-) · [**Fonctionnalités**](#-fonctionnalités) · [**En images**](#%EF%B8%8F-en-images) · [**Télécharger**](#%EF%B8%8F-télécharger) · [**Questions fréquentes**](#-questions-fréquentes)
+<img src="docs/screenshots/01-choisir.png" alt="Amorce : la clé USB et les quatre systèmes au choix" width="900">
 
 </div>
 
 <br>
 
----
-
-## 💡 Pourquoi Amorce ?
-
-Android sur un PC, c'est une seconde vie pour un portable fatigué, ou simplement toutes vos applications Android sur grand écran. Mais préparer la clé à la main, c'est long et risqué : la bonne image à trouver, l'outil d'écriture, le démarrage qui refuse, la clé contrefaite qui perd tout sans prévenir…
-
-**Amorce s'occupe de tout en quelques clics**, en français, et vérifie chaque étape : la clé, le téléchargement, l'écriture et même votre PC.
-
-<br>
-
-## ✨ Fonctionnalités
+## Quatre clés, une seule fenêtre
 
 <table>
 <tr>
-<td width="50%" valign="top">
-
-### 🔌 Une clé Android 17 en quelques clics
-- **Android 17** (LineageOS 24) pour PC, **téléchargé et vérifié** pour vous.
-- Ou **votre propre ISO**, déjà sur votre PC.
-- **Menu de démarrage en français**.
-- Un **LISEZ-MOI** sur la clé, avec les touches de démarrage par marque.
-
+<td width="50%" align="center" valign="top">
+<img src="docs/screenshots/02-windows.png" alt="Composer une clé Windows"><br>
+<b>Windows sur mesure</b><br>
+<sub>Installe Windows 10 ou 11 depuis l'ISO de Microsoft, avec le compte du client, ses logiciels et ses pilotes, sans le superflu. Le client garde sa propre licence.</sub>
 </td>
-<td width="50%" valign="top">
-
-### 🪟 Avec Windows, ou sans
-- **À côté de Windows** : un menu propose les deux au démarrage.
-- **À la place de Windows** : ⚠️ tout le disque choisi est effacé.
-- **Play Store et apps Google** en option (sinon microG et F-Droid).
-- **Android portable** : vos apps et réglages restent sur la clé.
-
+<td width="50%" align="center" valign="top">
+<img src="docs/screenshots/03-android-tv.png" alt="Composer une clé Android TV"><br>
+<b>Android TV</b><br>
+<sub>Un vieux PC devient le boîtier du salon : applications, Wi-Fi, logo au démarrage, mémoire conservée sur la clé.</sub>
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
-
-### 🧭 Compatible et prévenant
-- **Secure Boot** peut rester activé.
-- Les **anciens PC à BIOS** démarrent aussi.
-- **Vérification du PC** : processeur, place, carte graphique.
-- Les réglages de Windows qui bloquent l'installation sont **signalés**.
-
+<td width="50%" align="center" valign="top">
+<img src="docs/screenshots/04-android-17.png" alt="Composer une clé Android 17"><br>
+<b>Android 17</b><br>
+<sub>LineageOS 24 à côté de Windows ou à sa place, avec ou sans Play Store, en version portable si vous voulez.</sub>
 </td>
-<td width="50%" valign="top">
-
-### 🛡️ Une clé de confiance
-- **Détection des fausses clés** qui mentent sur leur capacité.
-- **Relecture complète** de la clé après écriture.
-- Vos **disques internes n'apparaissent jamais** dans la liste.
-- Une **confirmation** avant d'effacer.
-
+<td width="50%" align="center" valign="top">
+<img src="docs/screenshots/05-retro.png" alt="Composer une clé console rétro"><br>
+<b>Console rétro</b><br>
+<sub>14 consoles à la manette. La clé garde une partie « JEUX », visible dans Windows, pour vos propres jeux et BIOS.</sub>
 </td>
 </tr>
 </table>
 
-> [!WARNING]
-> **La clé USB choisie est entièrement effacée.** Copiez d'abord ce que vous voulez garder.
->
-> **« À la place de Windows » efface tout le disque choisi** : Windows, les programmes et vos fichiers. Faites une sauvegarde avant.
-
 <br>
 
-## 🖼️ En images
+## Une clé toujours préparée de la même façon
+
+Préparation, test de capacité (qui démasque les fausses clés), écriture, **relecture de chaque octet**, et la table des partitions en dernier : une clé interrompue reste vide.
 
 <table>
 <tr>
-<td width="50%" align="center">
-<img src="docs/screenshots/02-ecriture.png" alt="Écriture de la clé avec la progression de chaque étape"><br>
-<b>Écriture</b><br><sub>Vous suivez chaque étape, de la capacité à la relecture.</sub>
-</td>
-<td width="50%" align="center">
-<img src="docs/screenshots/03-fini.png" alt="La clé est prête, avec la marche à suivre"><br>
-<b>La clé est prête</b><br><sub>Trois gestes, et la touche à presser selon la marque du PC.</sub>
-</td>
+<td width="50%" align="center"><img src="docs/screenshots/06-ecriture.png" alt="Écriture de la clé, étape par étape"><br><sub>Chaque étape se suit à l'écran.</sub></td>
+<td width="50%" align="center"><img src="docs/screenshots/07-fini.png" alt="La clé est prête, avec la marche à suivre"><br><sub>La touche à presser, selon la marque du PC.</sub></td>
 </tr>
 <tr>
-<td colspan="2" align="center">
-<img src="docs/screenshots/04-verifier.png" alt="Vérification du PC avant installation" width="640"><br>
-<b>Vérifier ce PC</b><br><sub>Ce qui bloque l'installation, avec le bouton pour le régler.</sub>
-</td>
+<td colspan="2" align="center"><img src="docs/screenshots/08-verifier.png" alt="Vérification du PC avant installation d'Android" width="640"><br><sub>« Vérifier ce PC » : ce qui bloque l'installation d'Android, avant de commencer.</sub></td>
 </tr>
 </table>
 
 <div align="center"><sub><i>Captures du logiciel avec des données d'exemple.</i></sub></div>
+
+> [!WARNING]
+> **La clé USB choisie est entièrement effacée.** Copiez d'abord ce que vous voulez garder.
+>
+> Installer un système sur un PC peut aussi **effacer son disque**. Faites une sauvegarde avant.
 
 <br>
 
@@ -127,58 +87,16 @@ Android sur un PC, c'est une seconde vie pour un portable fatigué, ou simplemen
 
 | Fichier | Pour qui ? |
 |---|---|
-| **`Amorce-Setup-1.0.0.exe`** | Installation classique, avec raccourcis sur le Bureau et dans le menu Démarrer. **Recommandé.** |
-| **`Amorce-Portable-1.0.0.zip`** | Aucune installation : décompressez, puis lancez `Amorce.exe`. |
+| **`Amorce-Setup-2.1.0.exe`** | Installation classique, avec raccourcis. **Recommandé.** |
+| **`Amorce-Portable-2.1.0.zip`** | Aucune installation : décompressez, puis lancez `Amorce.exe`. |
 
 > **Windows affiche « Windows a protégé votre ordinateur » ?** C'est normal pour un logiciel récent. Cliquez sur **Informations complémentaires**, puis sur **Exécuter quand même**.
 
-### 🖥️ Configuration requise
-- **Windows 10 ou 11**, 64 bits, avec les droits d'administrateur. Rien d'autre à installer.
-- Une **clé USB de 8 Go ou plus** (plus grande pour Android portable).
-- **Internet** pour télécharger Android (environ 2,9 Go, plus 1,4 Go avec les apps Google).
-- Sur le PC à équiper, **4 Go de mémoire** conseillés.
-
-<br>
-
-## 🚀 En trois gestes
-
-1. **Composez votre clé** : à côté ou à la place de Windows, avec ou sans Google, portable ou non.
-2. **Créez la clé** et laissez Amorce faire.
-3. **Démarrez le PC sur la clé** : essayez Android, puis installez-le si vous le souhaitez.
-
-<br>
-
-## ❓ Questions fréquentes
-
-<details>
-<summary><b>Est-ce que ça efface mon Windows ?</b></summary>
-<br>
-Pas avec « À côté de Windows ». Avec « À la place de Windows », oui : tout le disque choisi est effacé, après un code à recopier. La clé USB, elle, est effacée dans tous les cas.
-</details>
-
-<details>
-<summary><b>L'installateur d'Android est-il en français ?</b></summary>
-<br>
-Non. Amorce et le menu de démarrage sont en français, mais <b>l'installateur d'Android est en anglais</b>.
-</details>
-
-<details>
-<summary><b>Mon PC est-il compatible ?</b></summary>
-<br>
-Ouvrez « Vérifier ce PC » dans Amorce. Vous pouvez aussi essayer Android depuis la clé avant de l'installer. <b>Toutes les cartes graphiques NVIDIA ne sont pas bien prises en charge</b> : si l'écran reste noir, essayez l'entrée « PC avec carte NVIDIA » du menu.
-</details>
-
-<details>
-<summary><b>Un écran bleu apparaît au premier démarrage.</b></summary>
-<br>
-C'est Secure Boot qui demande votre accord, une seule fois par PC. La marche à suivre est dans le LISEZ-MOI de la clé.
-</details>
-
-<details>
-<summary><b>Et le Play Store ?</b></summary>
-<br>
-Activez « Play Store et apps Google » avant de créer la clé. L'option n'est proposée que lorsque le module correspond à la version d'Android. Sans elle, vous avez microG et F-Droid.
-</details>
+### Configuration requise
+- **Windows 10 ou 11**, 64 bits, avec les droits d'administrateur. .NET est fourni avec Amorce.
+- Une **clé USB de 8 Go ou plus** ; 16 Go ou plus pour Windows ou Android portable.
+- **Internet** pour télécharger Android, Android TV ou les émulateurs. Pour Windows, l'ISO officielle de Microsoft.
+- **Secure Boot** reste actif pour Windows et Android 17. Il doit être coupé pour Android TV et la console rétro.
 
 <br>
 
@@ -190,6 +108,6 @@ Activez « Play Store et apps Google » avant de créer la clé. L'option n'est 
 
 **Amorce**, conçu et développé par **S.O.S INFO LUDO**
 
-<sub>Android pour PC vient du projet <a href="https://github.com/mateusseiboth/android_device_pc_x86_64">mateusseiboth/android_device_pc_x86_64</a> (LineageOS 24). Merci à son auteur.<br>Logiciel gratuit, tous droits réservés. Amorce est indépendant de Google, de Microsoft et de LineageOS : il n'est ni affilié à eux, ni approuvé par eux.<br>Android et Google Play sont des marques de Google LLC. Windows est une marque de Microsoft.</sub>
+<sub>S'appuie sur <a href="https://github.com/mateusseiboth/android_device_pc_x86_64">LineageOS 24 pour PC</a>, <a href="https://github.com/LineageOS-TV-x86/x86_64_tv">LineageOS TV x86</a>, Alpine Linux, RetroArch et ses émulateurs, et DiscUtils. Merci à leurs auteurs.<br>La version Google TV vient de la communauté et peut être limitée dans le temps.<br>Logiciel gratuit, tous droits réservés. Amorce est indépendant de Google, de Microsoft et de LineageOS. Android et Google Play sont des marques de Google LLC. Windows est une marque de Microsoft.</sub>
 
 </div>
