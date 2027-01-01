@@ -4,24 +4,24 @@
 
 ### Que doit démarrer cette clé ?
 
-*Windows sur mesure, Android TV, Android 17 ou une console rétro :<br>une seule fenêtre prépare la clé USB, l'écrit et la relit en entier.*
+*Windows sur mesure, Android TV, Android 17, Linux, ChromeOS Flex ou une console rétro :<br>une seule fenêtre prépare la clé USB, l'écrit et la relit en entier.*
 
 <br>
 
-[![Télécharger](https://img.shields.io/badge/⬇_Télécharger-version_2.1.0-62B6F7?style=for-the-badge&labelColor=0A1120)](https://github.com/lerapeurdu62280-debug/Amorce-Download/releases/latest)
+[![Télécharger](https://img.shields.io/badge/⬇_Télécharger-version_2.2.0-62B6F7?style=for-the-badge&labelColor=0A1120)](https://github.com/lerapeurdu62280-debug/Amorce-Download/releases/latest)
 [![Prix](https://img.shields.io/badge/prix-gratuit-62B6F7?style=for-the-badge&labelColor=0A1120)](#%EF%B8%8F-télécharger)
 [![Windows](https://img.shields.io/badge/Windows-10%20%2F%2011-62B6F7?style=for-the-badge&labelColor=0A1120)](#%EF%B8%8F-télécharger)
 [![Discord](https://img.shields.io/badge/Discord-rejoindre_l%E2%80%99atelier-62B6F7?style=for-the-badge&logo=discord&logoColor=white&labelColor=0A1120)](https://discord.gg/W5hd36CW6b)
 
 <br>
 
-<img src="docs/screenshots/01-choisir.png" alt="Amorce : la clé USB et les quatre systèmes au choix" width="900">
+<img src="docs/screenshots/01-choisir.png" alt="Amorce : la clé USB et les cinq systèmes au choix" width="900">
 
 </div>
 
 <br>
 
-## Quatre clés, une seule fenêtre
+## Cinq clés, une seule fenêtre
 
 <table>
 <tr>
@@ -46,6 +46,18 @@
 <img src="docs/screenshots/05-retro.png" alt="Composer une clé console rétro"><br>
 <b>Console rétro</b><br>
 <sub>14 consoles à la manette. La clé garde une partie « JEUX », visible dans Windows, pour vos propres jeux et BIOS.</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" align="center" valign="top">
+<img src="docs/screenshots/09-linux.png" alt="Composer une clé Linux ou ChromeOS Flex"><br>
+<b>Linux et ChromeOS</b> <sub>(nouveau)</sub><br>
+<sub>Mint, Zorin, Ubuntu, Lubuntu, ChromeOS Flex, Debian ou Fedora. L'image officielle est téléchargée, vérifiée, écrite puis relue, sans autre logiciel.</sub>
+</td>
+<td width="50%" align="center" valign="top">
+<img src="docs/screenshots/10-guide.png" alt="Onglet Guide : le pas à pas de l'intervention"><br>
+<b>Le guide est dans le logiciel</b> <sub>(nouveau)</sub><br>
+<sub>Pour Linux, ChromeOS et Android TV, un pas à pas à cocher au fil de l'intervention.</sub>
 </td>
 </tr>
 </table>
@@ -87,15 +99,15 @@ Préparation, test de capacité (qui démasque les fausses clés), écriture, **
 
 | Fichier | Pour qui ? |
 |---|---|
-| **`Amorce-Setup-2.1.0.exe`** | Installation classique, avec raccourcis. **Recommandé.** |
-| **`Amorce-Portable-2.1.0.zip`** | Aucune installation : décompressez, puis lancez `Amorce.exe`. |
+| **`Amorce-Setup-2.2.0.exe`** | Installation classique, avec raccourcis. **Recommandé.** |
+| **`Amorce-Portable-2.2.0.zip`** | Aucune installation : décompressez, puis lancez `Amorce.exe`. |
 
 > **Windows affiche « Windows a protégé votre ordinateur » ?** C'est normal pour un logiciel récent. Cliquez sur **Informations complémentaires**, puis sur **Exécuter quand même**.
 
 ### Configuration requise
 - **Windows 10 ou 11**, 64 bits, avec les droits d'administrateur. .NET est fourni avec Amorce.
 - Une **clé USB de 8 Go ou plus** ; 16 Go ou plus pour Windows ou Android portable.
-- **Internet** pour télécharger Android, Android TV ou les émulateurs. Pour Windows, l'ISO officielle de Microsoft.
+- **Internet** pour télécharger Linux, ChromeOS Flex, Android, Android TV ou les émulateurs. Pour Windows, l'ISO officielle de Microsoft.
 - **Secure Boot** reste actif pour Windows et Android 17. Il doit être coupé pour Android TV et la console rétro.
 
 <br>
@@ -108,6 +120,6 @@ Préparation, test de capacité (qui démasque les fausses clés), écriture, **
 
 **Amorce**, conçu et développé par **S.O.S INFO LUDO**
 
-<sub>S'appuie sur <a href="https://github.com/mateusseiboth/android_device_pc_x86_64">LineageOS 24 pour PC</a>, <a href="https://github.com/LineageOS-TV-x86/x86_64_tv">LineageOS TV x86</a>, Alpine Linux, RetroArch et ses émulateurs, et DiscUtils. Merci à leurs auteurs.<br>La version Google TV vient de la communauté et peut être limitée dans le temps.<br>Logiciel gratuit, tous droits réservés. Amorce est indépendant de Google, de Microsoft et de LineageOS. Android et Google Play sont des marques de Google LLC. Windows est une marque de Microsoft.</sub>
+<sub>S'appuie sur <a href="https://github.com/mateusseiboth/android_device_pc_x86_64">LineageOS 24 pour PC</a>, <a href="https://github.com/LineageOS-TV-x86/x86_64_tv">LineageOS TV x86</a>, Alpine Linux, RetroArch et ses émulateurs, DiscUtils, et les images officielles de Linux Mint, Zorin, Ubuntu, Debian, Fedora et ChromeOS Flex. Merci à leurs auteurs.<br>La version Google TV vient de la communauté et peut être limitée dans le temps.<br>Logiciel gratuit, tous droits réservés. Amorce est indépendant de Google, de Microsoft et de LineageOS. Android, Google Play et ChromeOS sont des marques de Google LLC. Windows est une marque de Microsoft.</sub>
 
 </div>
