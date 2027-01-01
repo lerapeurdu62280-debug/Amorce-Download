@@ -8,7 +8,7 @@
 
 <br>
 
-[![Télécharger](https://img.shields.io/badge/⬇_Télécharger-version_2.2.0-62B6F7?style=for-the-badge&labelColor=0A1120)](https://github.com/lerapeurdu62280-debug/Amorce-Download/releases/latest)
+[![Télécharger](https://img.shields.io/badge/⬇_Télécharger-version_2.2.1-62B6F7?style=for-the-badge&labelColor=0A1120)](https://github.com/lerapeurdu62280-debug/Amorce-Download/releases/latest)
 [![Prix](https://img.shields.io/badge/prix-gratuit-62B6F7?style=for-the-badge&labelColor=0A1120)](#%EF%B8%8F-télécharger)
 [![Windows](https://img.shields.io/badge/Windows-10%20%2F%2011-62B6F7?style=for-the-badge&labelColor=0A1120)](#%EF%B8%8F-télécharger)
 [![Discord](https://img.shields.io/badge/Discord-rejoindre_l%E2%80%99atelier-62B6F7?style=for-the-badge&logo=discord&logoColor=white&labelColor=0A1120)](https://discord.gg/W5hd36CW6b)
@@ -99,8 +99,8 @@ Préparation, test de capacité (qui démasque les fausses clés), écriture, **
 
 | Fichier | Pour qui ? |
 |---|---|
-| **`Amorce-Setup-2.2.0.exe`** | Installation classique, avec raccourcis. **Recommandé.** |
-| **`Amorce-Portable-2.2.0.zip`** | Aucune installation : décompressez, puis lancez `Amorce.exe`. |
+| **`Amorce-Setup-2.2.1.exe`** | Installation classique, avec raccourcis. **Recommandé.** |
+| **`Amorce-Portable-2.2.1.zip`** | Aucune installation : décompressez, puis lancez `Amorce.exe`. |
 
 > **Windows affiche « Windows a protégé votre ordinateur » ?** C'est normal pour un logiciel récent. Cliquez sur **Informations complémentaires**, puis sur **Exécuter quand même**.
 
